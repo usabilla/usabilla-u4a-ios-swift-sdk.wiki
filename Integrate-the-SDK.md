@@ -2,48 +2,27 @@
 
 ### With Cocoapods
 
-The Usabilla SDK is currently served through Cocoapods.
-
-Include `pod 'UsabillaFeedbackSDK', :git => 'https://github.com/usabilla/usabilla-l4a-ios-sdk.git'` in your Pod file and run `pod install` to install the SDK.
-
-### Manually
-
-Clone this repository and copy the content of the folder FeedbackSDK (header files, static library and assets catalog) in your project.
-Please manually add the following dependencies to your project if not already using it:
-- [MBProgressHUD](https://github.com/jdg/MBProgressHUD)
-
-Make sure to add `-ObjC` under *other linker flags* in your **Build settings**
+Include `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabilla-u4a-ios-swift-sdk.git'` in your Pod file and run `pod install` to install the SDK.
 
 
+## How to get started
 
-## In the code
+### On the web
+- Create a new app on your [Usabilla](https://app.usabilla.com/member/) Live for Apps section.
+- Copy th AppId from the app you wish to use in your SDK.
 
-* Include `Feedback-SDK.h` in your ViewController header file.
-* If you want, you can take an optional screenshot of the current view wherever you feel is appropriate with `UIImage *image = [self.view usa_screenshot];`
-* Launch the SDK using
+
+### On the SDK
+- Include `import UsabillaFeedbackForm` in your ViewController.
+- Save the AppId you created on the web on a local variable.
+- If you want, you can take an optional screenshot of the current view wherever you feel is appropriate with `let image = UsabillaFeedbackForm.takeScreenshot(self.view)`
+- Implement the `UsabillaFeedbackFormDelegate` protocol in your ViewController
+- Launch the form with: 
 
 ```
- [USAFeedbackController controllerWithScreenshot:image appID:@"YOUR APP ID" 
-                                                 delegate:self 
-                                                 response:^(USAFeedbackController *controller) {
-           UINavigationController *navigation = [[UINavigationController alloc]
-                                                initWithRootViewController:controller];
-          [self presentViewController:navigation animated:YES completion:nil];
- }];
+UsabillaFeedbackForm.initSDKWithScreenshot("appId", screenshot: nil, customVariables: nil)
+
 ```
 
+Pass `nil` as the `screenshot` parameter if you don't want to have a screenshot of the current view
 
-### Screenshot
-You can take a screenshot of the view currently being displayed using 
-
- `UIImage *image = [self.view usa_screenshot];`   
-
-You can then pass that screenshot, or any other image, to the feedback form to be reported alongside the rest of the feedback data using
-
-` [USAFeedbackController controllerWithScreenshot:image...]`
-
-You can also pass `nil ` as argument if you don't wish to provide any image.
-
-## Cancel button
-If you want to show a Cancel button to allow users to easily go back to your app use:
-`controller.showsCancelButton = YES;`
