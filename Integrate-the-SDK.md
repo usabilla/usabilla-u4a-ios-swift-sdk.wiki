@@ -9,7 +9,7 @@ Include `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabil
 
 ### On the web
 - Create a new app on your [Usabilla](https://app.usabilla.com/member/) Live for Apps section.
-- Copy th AppId from the app you wish to use in your SDK.
+- Copy the AppId from the app you wish to use in your SDK.
 
 
 ### In your App
