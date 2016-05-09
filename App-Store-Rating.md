@@ -1,7 +1,7 @@
 It is possible to invite the user to leave a review of your application in the App Store.
 This invitation will only be showed if:
 * The user gave a positive rating (4-5 / 5) the Usabilla feedback form.
-* You have set the App Store's App Id of the app you wish to review in the USAFeedbackController.
+* You have set the appStoreId property in the UsabillaFeedbackForm.
 * You have enabled the feature (default is disabled)
 
 
