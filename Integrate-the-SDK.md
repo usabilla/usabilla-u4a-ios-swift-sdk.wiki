@@ -16,7 +16,7 @@ Include `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabil
 - Include `import UsabillaFeedbackForm` in your ViewController.
 - Save the AppId you created on the web on a local variable.
 - If you want, you can take an optional screenshot of the current view wherever you feel is appropriate with `let image = UsabillaFeedbackForm.takeScreenshot(self.view)`
-- Implement the `UsabillaFeedbackFormDelegate` protocol in your ViewController
+- Implement the `UsabillaFeedbackFormDelegate` protocol in your ViewController and set your ViewController as the sdk's delegate
 - Launch the form with `UsabillaFeedbackForm.initSDKWithScreenshot`
 
 
