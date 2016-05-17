@@ -2,7 +2,7 @@
 
 ### With Cocoapods
 
-Include `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabilla-u4a-ios-swift-sdk.git'` in your Pod file and run `pod install` to install the SDK.
+Include `use_frameworks!` and `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabilla-u4a-ios-swift-sdk.git'` in your Pod file and run `pod install` to install the SDK.
 
 
 ## How to get started
@@ -13,6 +13,7 @@ Include `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabil
 
 
 ### In your App
+
 - Include `import UsabillaFeedbackForm` in your ViewController.
 - Save the AppId you created on the web on a local variable.
 - If you want, you can take an optional screenshot of the current view wherever you feel is appropriate with `let image = UsabillaFeedbackForm.takeScreenshot(self.view)`
