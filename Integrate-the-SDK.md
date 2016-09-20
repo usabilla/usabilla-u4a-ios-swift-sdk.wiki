@@ -37,11 +37,11 @@ class ViewController: UIViewController, UsabillaFeedbackFormDelegate {
     }
 
     
-    func feedbackFromLoadedCorreclty(form: UINavigationController, active: Bool) {
+    func feedbackFormLoadedCorrectly(form: UINavigationController, active: Bool) {
         presentViewController(form, animated: true, completion: nil)
     }
     
-    func feedbackFromLoadedIncorreclty(backupForm: UINavigationController) {
+    func feedbackFormLoadedIncorrectly(backupForm: UINavigationController) {
         presentViewController(backupForm, animated: true, completion: nil)
     }
 
