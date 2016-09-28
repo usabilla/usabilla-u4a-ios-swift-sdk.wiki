@@ -2,7 +2,7 @@
 
 ### With Cocoapods
 
-Include `use_frameworks!` and `pod 'UsabillaFeedbackForm', :git => 'https://github.com/usabilla/usabilla-u4a-ios-swift-sdk.git'` in your Pod file and run `pod install` to install the SDK.
+Include `use_frameworks!` and `pod 'UsabillaFeedbackForm', '~> 2.1'` in your Pod file and run `pod install` to install the SDK.
 
 
 ## How to get started
@@ -17,8 +17,8 @@ Include `use_frameworks!` and `pod 'UsabillaFeedbackForm', :git => 'https://gith
 - Include `import UsabillaFeedbackForm` in your ViewController.
 - Save the AppId you created on the web on a local variable.
 - If you want, you can take an optional screenshot of the current view wherever you feel is appropriate with `let image = UsabillaFeedbackForm.takeScreenshot(self.view)`
-- Implement the `UsabillaFeedbackFormDelegate` protocol in your ViewController and set your ViewController as the sdk's delegate
-- Launch the form with `UsabillaFeedbackForm.initSDKWithScreenshot`
+- Implement the `UsabillaFeedbackFormDelegate` protocol in your ViewController and set your ViewController as the SDK's delegate
+- Launch the form with `UsabillaFeedbackForm.loadFeedbackForm`
 
 
 
@@ -33,7 +33,7 @@ class ViewController: UIViewController, UsabillaFeedbackFormDelegate {
         let image = UsabillaFeedbackForm.takeScreenshot(self.view)
         let customVariables = ["customer":"gigio", "number" : 1]
 
-        UsabillaFeedbackForm.initSDKWithScreenshot("appId", screenshot: image, customVariables: customVariables)
+        UsabillaFeedbackForm.loadFeedbackForm("appId", screenshot: image, customVariables: customVariables)
     }
 
     
@@ -52,7 +52,7 @@ Pass `nil` as the `screenshot` parameter if you don't want to have a screenshot 
 
 ### Custom Screenshot & Sensitive Informations
 
-Instead of taking the screenshot using the `UsabillaFeedbackForm.takeScreenshot()` method, you can provide any image you wish by passing it as the `image` parameter when calling `UsabillaFeedbackForm.initSDKWithScreenshot()`
+Instead of taking the screenshot using the `UsabillaFeedbackForm.takeScreenshot()` method, you can provide any image you wish by passing it as the `image` parameter when calling `UsabillaFeedbackForm.loadFeedbackForm()`
 
 
 This will allow you to hide any user sensitive or private information by, for example, taking the screenshot yourself, removing all unwanted information and submitting the censored version.
