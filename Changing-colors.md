@@ -36,7 +36,7 @@ override func viewDidLoad() {
     configurator.primaryTextColor = UIColor.greenColor()
     configurator.headerColor = UIColor.redColor()
     configurator.headerTextColor = UIColor.whiteColor()
-    `UsabillaFeedbackForm.loadFeedbackForm("FORMID", screenshot: nil, customVariables: nil, themeConfig: configurator)`
+    UsabillaFeedbackForm.loadFeedbackForm("FORMID", screenshot: nil, customVariables: nil, themeConfig: configurator)
 }
 ```
 
