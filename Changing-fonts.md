@@ -5,6 +5,7 @@ If that is not the case, the SDK will use the default system font for the italic
 
 
 ```
-UsabillaThemeConfigurator.sharedInstance.customFont= UIFont(name: "Helvetica-LightOblique", size: 20)
+let config = UsabillaThemeConfigurator()
+config.customFont= UIFont(name: "Helvetica-LightOblique", size: 20)
 
 ```
