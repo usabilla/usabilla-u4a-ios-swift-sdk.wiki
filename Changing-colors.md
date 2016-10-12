@@ -19,8 +19,12 @@ The following image displays an example of how the elements are grouped.
 [[Images/wikiapp.jpg]]
 
 ## Changing the colors
-All the colors can be changed setting the `UsabillaThemeConfigurator` object.  
-In `viewDidLoad` get the shared instance of `UsabillaThemeConfigurator` and set the properties you wish.
+The best way to change the colors is to use the colors picker in the advanced configuration panel, in the Usabilla web interface.
+
+All the colors can also be changed setting a `UsabillaThemeConfigurator` object.
+The object can be created and configured at any time, and it must be passed to the form as a parameter in `UsabillaFeedbackForm.loadFeedbackForm()`
+
+Keep in mind that the colors set on the web will override those set in the SDK.
 
 You can change these colors wherever you want and the feedback form will update accordingly the next time it is launched.
 
@@ -28,18 +32,15 @@ You can change these colors wherever you want and the feedback form will update 
 override func viewDidLoad() {
     super.viewDidLoad()
     
-    let configurator =  UsabillaThemeConfigurator.sharedInstance
+    let configurator =  UsabillaThemeConfigurator()
     configurator.primaryTextColor = UIColor.greenColor()
     configurator.headerColor = UIColor.redColor()
     configurator.headerTextColor = UIColor.whiteColor()
-    
+    `UsabillaFeedbackForm.loadFeedbackForm("FORMID", screenshot: nil, customVariables: nil, themeConfig: configurator)`
 }
 ```
 
-Keep in mind that the object holding the theme configuration is shared between all instances, therefore it is not possible to customize two form differently at the same time.
-If you wish to do so, switch back and forth between two set of customization methods before displaying the form.
-
 ## Status bar color
-You can specify the color of the status bar by setting the statusBarColor with a `UIBarStyle`.    
+You can specify the color of the status bar by setting the statusBarColor with a `UIStatusBarStyle`.    
 
-`UsabillaThemeConfigurator.sharedInstance.statusBarColor = UIStatusBarStyle.LightContent`
+`configurator.statusBarColor = .Default`
