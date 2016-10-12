@@ -17,7 +17,8 @@ The images will be displayed with an alpha value of 0.5 when unselected, and wit
     let c = UIImage(named: "3")!
     let d = UIImage(named: "4")!
     let e = UIImage(named: "5")!
-    UsabillaThemeConfigurator.sharedInstance.enabledEmoticons = [a,b,c,d,e]
+    let themeConfig =  UsabillaThemeConfigurator()
+    themeConfig.enabledEmoticons = [a,b,c,d,e]
 
 ```
 
@@ -30,8 +31,9 @@ The icons drawable will be selected from one of the two lists according to its s
     let enabled = createEnabledArray()
     let disabled = createDisabledArray()
 
-    UsabillaThemeConfigurator.sharedInstance.enabledEmoticons = enabled
-    UsabillaThemeConfigurator.sharedInstance.disabledEmoticons = disabled
+    let themeConfig =  UsabillaThemeConfigurator()
+    themeConfig.enabledEmoticons = enabled
+    themeConfig.disabledEmoticons = disabled
 
 ```
 
@@ -43,7 +45,8 @@ The first will be the full star, the second the empty version.
 Keep in mind that, in order to see a Rating Bar in your form, you must first enable it in the [Usabilla for App](https://app.usabilla.com/member/apps/) page.
 
 ```
-    UsabillaThemeConfigurator.sharedInstance.fullStar = UIImage(named: "fullStar")!
-    UsabillaThemeConfigurator.sharedInstance.emptyStar = UIImage(named: "emptyStar")!
+    let themeConfig =  UsabillaThemeConfigurator()
+    themeConfig.fullStar = UIImage(named: "fullStar")!
+    themeConfig.emptyStar = UIImage(named: "emptyStar")!
 
 ```
