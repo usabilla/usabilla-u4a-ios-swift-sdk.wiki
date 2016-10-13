@@ -57,6 +57,12 @@ Instead of taking the screenshot using the `UsabillaFeedbackForm.takeScreenshot(
 
 This will allow you to hide any user sensitive or private information by, for example, taking the screenshot yourself, removing all unwanted information and submitting the censored version.
 
-## Cancel button
+## Optional buttons
+### Cancel button
 If you want to show a Cancel button to allow users to easily go back to your app use:
 `UsabillaFeedbackForm.showCancelButton = true`
+
+### Give more feedback buttons
+If the user is not redirected to the app store, you can prompt him to restart the form to leave additional feedback.
+This behaviour is disabled by default and can be enabled setting 
+`UsabillaFeedbackForm.hideGiveMoreFeedback = false`
