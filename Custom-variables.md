@@ -3,7 +3,7 @@ Custom variables are held in a dictionary.
 
 After you have initialised your controller, you can easily set custom variables using
 ```
-var customVariables: [String : AnyObject] = [:]
+var customVariables: [String : Any] = [:]
 customVariables["user"] = "Mario"
 customVariables["age"] = 10
 ```
