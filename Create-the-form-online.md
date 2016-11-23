@@ -15,7 +15,7 @@ You can create as many forms as you want, each of them with its own Form ID, and
 Most of the appearance and behaviour of your form must be set using the web interface.
 
 Things like:
-* Choose wether an element is optional or mandatory.
+* Choose whether an element is optional or mandatory.
 * Choose between emoticons or star rating.
 * Choose wether to use buttons or a slider for the NPS rating.
 * Set the text that appears throughout the form.
