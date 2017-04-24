@@ -11,6 +11,8 @@ The default file with the keys and the default text is the following:
 "usa_invite_rate_app_store" = "Rate on the App Store";
 "usa_form_continue_button" = "Next";
 "usa_form_close_button" = "Close";
+"usa_form_required_field_error" = "Please check this field";
+"usa_screnshot_placeholder" = "Add screenshot";
 
 ```
 
