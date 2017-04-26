@@ -44,4 +44,4 @@ You can specify the color of the status bar by setting the statusBarColor with a
 
 `configurator.statusBarColor = .default`
 
-To make this configuration work, you will also have to set, in your info.plist file, a new key named “View controller-based status bar appearance” to NO
+To make this configuration work, you will also have to set, in your info.plist file, a new key named `View controller-based status bar appearance` to NO
