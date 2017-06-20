@@ -37,7 +37,7 @@ The icons drawable will be selected from one of the two lists according to its s
 
 ```
 
-##Custom Stars
+## Custom Stars
 
 You can change the appearance of the star in the Star Rating by setting both fullStar and emptyStar in the UsabillaThemeConfigurator.
 The first will be the full star, the second the empty version.
