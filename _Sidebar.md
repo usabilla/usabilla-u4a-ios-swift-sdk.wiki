@@ -1,7 +1,6 @@
 **Installation**
 * [[Create the form online]]
 * [[Integrate the SDK]]
-* [[App Store Rating]]
 
 
 **Customizations**
