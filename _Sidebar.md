@@ -1,7 +1,3 @@
-**Installation**
-* [[Create the form online]]
-* [[Integrate the SDK]]
-
 
 **Customizations**
 * [[Changing colors]]
