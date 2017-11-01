@@ -1,17 +1,17 @@
-##Color groups
+## Color groups
 
 All the elements of the feedback form have been divided in groups based on their role in the interface.
-Changing a group color will affect all the elements of said group.
+Changing a group colour will affect all the elements of said group.
 
 The groups are and the element they affect are:
 
 
-1. **Title color**: Changes the color of all the question titles.
-2. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
-3. **Text color**: Changes the color of the general text, such as user input, paragraphs, checkboxes etc.
-4. **Error color:** Changes the color that highlights fields containing errors.
-5. **Background color**: Changes the color of the background.
-6. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
+1. **Title colour**: Changes the colour of all the question titles.
+2. **Accent colour**: Changes the colour of interactive or otherwise important components like sliders, checkboxes and buttons.
+3. **Text colour**: Changes the colour of the general text, such as user input, paragraphs, checkboxes etc.
+4. **Error colour:** Changes the color that highlights fields containing errors.
+5. **Background colour**: Changes the colour of the background.
+6. **Text on accent colour**: Changes the colour of the text displayed over elements with Accent colour background, such as selected buttons.
 
 The following image displays an example of how the elements are grouped.
 
