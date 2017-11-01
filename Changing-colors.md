@@ -6,12 +6,12 @@ Changing a group color will affect all the elements of said group.
 The groups are and the element they affect are:
 
 
-1. **Title color**: Changes the color of all the question titles.
-2. **Accent color**: Changes the color of interactive or otherwise important components like sliders, checkboxes and buttons.
-3. **Text color**: Changes the color of the general text, such as user input, paragraphs, checkboxes etc.
-4. **Error color:** Changes the color that highlights fields containing errors.
+1. **Title color**: Changes the color of all the question titles and headers.
+2. **Accent color**: Changes the color of interactive or otherwise important components like sliders and checkboxes.
+3. **Text color**: Changes the color of the general text, such as user input, paragraphs, checkbox options etc.
+4. **Validation message color:** The color that highlights fields which are either required and left blank or incorrectly filled.
 5. **Background color**: Changes the color of the background.
-6. **Text on accent color**: Changes the color of the text displayed over elements with Accent color background, such as selected buttons.
+6. **Text on accent color**: The color of the text displayed over elements in accent color, such as selected buttons and checkmarks in checkboxes.
 
 The following image displays an example of how the elements are grouped.
 
