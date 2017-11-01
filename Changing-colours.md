@@ -1,4 +1,4 @@
-## Color groups
+## Colour groups
 
 All the elements of the feedback form have been divided in groups based on their role in the interface.
 Changing a group colour will affect all the elements of said group.
