@@ -15,7 +15,8 @@ The groups are and the element they affect are:
 
 The following image displays an example of how the elements are grouped.
 
-[[Images/wikiapp.png]]
+[[Images/colors_apps_wiki_ios1@2x.png]]
+[[Images/colors_apps_wiki_ios2@2x.png]]
 
 ## Changing the colors
 The best way to change the colors is to use the colors picker in the advanced configuration panel, in the Usabilla web interface.
